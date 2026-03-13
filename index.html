@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>One Day in Monaco â April 3, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --red: #E8001C;
+      --dark: #0f0f1a;
+      --dark2: #1a1a2e;
+      --gold: #C9A84C;
+      --gold-light: #f0d080;
+      --white: #ffffff;
+      --off-white: #f8f6f1;
+      --gray: #6b6b80;
+      --light: #f2f0eb;
+      --card-bg: #ffffff;
+      --border: rgba(0,0,0,0.08);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--off-white);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    /* ââ NAV ââ */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(15,15,26,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(201,168,76,0.2);
+      padding: 0 2rem;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 60px;
+    }
+    .nav-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      color: var(--gold);
+      letter-spacing: 0.05em;
+      text-decoration: none;
+    }
+    .nav-links {
+      display: flex; gap: 1.5rem; list-style: none;
+    }
+    .nav-links a {
+      color: rgba(255,255,255,0.7);
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+
+    /* ââ HERO ââ */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(160deg, #0f0f1a 0%, #1a1a2e 50%, #2a0a10 100%);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center;
+      padding: 80px 2rem 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C9A84C' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .hero-flag {
+      font-size: 4rem; margin-bottom: 1.5rem;
+      animation: float 4s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+    .hero-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(3.5rem, 9vw, 7rem);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1;
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+    }
+    .hero h1 span { color: var(--gold); }
+    .hero-subtitle {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 2.5rem;
+    }
+    .hero-chips {
+      display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center;
+      margin-bottom: 3rem;
+    }
+    .chip {
+      background: rgba(201,168,76,0.15);
+      border: 1px solid rgba(201,168,76,0.35);
+      color: var(--gold-light);
+      padding: 0.4rem 1rem;
+      border-radius: 100px;
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+    .hero-scroll {
+      display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+      color: rgba(255,255,255,0.35);
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse { 0%,100% { opacity: 0.35; } 50% { opacity: 0.7; } }
+    .scroll-line {
+      width: 1px; height: 40px;
+      background: linear-gradient(to bottom, rgba(201,168,76,0.6), transparent);
+    }
+
+    /* ââ SECTIONS ââ */
+    section { padding: 5rem 2rem; }
+    .container { max-width: 900px; margin: 0 auto; }
+
+    .section-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 0.5rem;
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 0.75rem;
+    }
+    .section-desc {
+      color: var(--gray);
+      font-size: 1rem;
+      max-width: 600px;
+      margin-bottom: 3rem;
+    }
+
+    /* ââ STATS BAR ââ */
+    .stats-bar {
+      background: var(--dark2);
+      padding: 2rem;
+    }
+    .stats-grid {
+      max-width: 900px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 2rem;
+    }
+    .stat {
+      text-align: center;
+    }
+    .stat-icon { font-size: 1.5rem; margin-bottom: 0.5rem; }
+    .stat-value {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem; font-weight: 700;
+      color: var(--gold); margin-bottom: 0.25rem;
+    }
+    .stat-label {
+      font-size: 0.75rem; color: rgba(255,255,255,0.5);
+      text-transform: uppercase; letter-spacing: 0.1em;
+    }
+
+    /* ââ TIMELINE ââ */
+    .timeline { position: relative; }
+    .timeline::before {
+      content: '';
+      position: absolute; left: 80px; top: 0; bottom: 0;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--red), var(--gold), var(--dark2));
+    }
+
+    .time-block {
+      display: flex; gap: 1.5rem;
+      margin-bottom: 2rem;
+      position: relative;
+    }
+    .time-col {
+      width: 80px; flex-shrink: 0;
+      text-align: right;
+      padding-right: 1.5rem;
+      position: relative;
+    }
+    .time-tag {
+      display: inline-block;
+      background: var(--dark2);
+      color: var(--gold);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      padding: 0.3rem 0.5rem;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .timeline-dot {
+      position: absolute;
+      right: -7px; top: 8px;
+      width: 14px; height: 14px;
+      border-radius: 50%;
+      background: var(--red);
+      border: 2px solid var(--off-white);
+      z-index: 1;
+    }
+    .time-content {
+      flex: 1;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.25rem 1.5rem;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+      transition: box-shadow 0.2s, transform 0.2s;
+    }
+    .time-content:hover {
+      box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+      transform: translateY(-2px);
+    }
+    .time-header {
+      display: flex; align-items: flex-start; justify-content: space-between;
+      gap: 1rem; margin-bottom: 0.5rem; flex-wrap: wrap;
+    }
+    .time-title {
+      font-weight: 700; font-size: 1.05rem; color: var(--dark);
+      display: flex; align-items: center; gap: 0.5rem;
+    }
+    .time-emoji { font-size: 1.2rem; }
+    .time-meta {
+      display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;
+    }
+    .badge {
+      padding: 0.2rem 0.6rem;
+      border-radius: 100px;
+      font-size: 0.7rem; font-weight: 600;
+    }
+    .badge-star { background: #fff8e6; color: #b8860b; }
+    .badge-free { background: #e8f5e9; color: #2e7d32; }
+    .badge-price { background: #f3f3f3; color: #555; }
+    .time-desc { color: var(--gray); font-size: 0.9rem; line-height: 1.6; margin-bottom: 0.75rem; }
+    .time-link {
+      display: inline-flex; align-items: center; gap: 0.35rem;
+      color: var(--red); font-size: 0.8rem; font-weight: 600;
+      text-decoration: none;
+      transition: gap 0.2s;
+    }
+    .time-link:hover { gap: 0.55rem; text-decoration: underline; }
+    .time-links { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+    /* ââ DAY HEADER MARKER ââ */
+    .day-phase {
+      display: flex; align-items: center; gap: 1rem;
+      margin-bottom: 2rem; margin-top: 1rem;
+    }
+    .day-phase-label {
+      font-size: 0.7rem; font-weight: 700; letter-spacing: 0.2em;
+      text-transform: uppercase; color: var(--white);
+      background: var(--red);
+      padding: 0.35rem 1rem; border-radius: 100px;
+      flex-shrink: 0;
+    }
+    .day-phase-line { flex: 1; height: 1px; background: var(--border); }
+
+    /* ââ TIP BOX ââ */
+    .tip-box {
+      background: #fffbf0;
+      border-left: 4px solid var(--gold);
+      border-radius: 0 12px 12px 0;
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0 2rem 0;
+      font-size: 0.88rem; color: #555;
+      display: flex; gap: 0.75rem; align-items: flex-start;
+    }
+    .tip-box strong { color: var(--gold); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; }
+
+    /* ââ RESTAURANT SECTION ââ */
+    .resto-grid {
+      display: grid; gap: 1.25rem;
+    }
+    .resto-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem;
+      display: flex; gap: 1.5rem;
+      align-items: flex-start;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+      transition: box-shadow 0.2s, transform 0.2s;
+      text-decoration: none; color: inherit;
+    }
+    .resto-card:hover {
+      box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+      transform: translateY(-2px);
+    }
+    .resto-stars-col {
+      flex-shrink: 0;
+      display: flex; flex-direction: column; align-items: center;
+      gap: 0.25rem;
+    }
+    .star-count {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem; font-weight: 700;
+      color: var(--gold); line-height: 1;
+    }
+    .star-label { font-size: 0.65rem; color: var(--gray); text-align: center; }
+    .resto-info { flex: 1; }
+    .resto-name {
+      font-weight: 700; font-size: 1.1rem; color: var(--dark); margin-bottom: 0.25rem;
+    }
+    .resto-meta {
+      font-size: 0.8rem; color: var(--gray); margin-bottom: 0.5rem;
+    }
+    .resto-meta span { color: var(--dark); font-weight: 500; }
+    .resto-tags { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.75rem; }
+    .tag {
+      background: var(--light); color: var(--gray);
+      font-size: 0.72rem; padding: 0.2rem 0.6rem; border-radius: 100px;
+    }
+    .resto-link {
+      font-size: 0.8rem; font-weight: 600; color: var(--red);
+      text-decoration: none; display: inline-flex; align-items: center; gap: 0.3rem;
+    }
+    .resto-link:hover { text-decoration: underline; }
+
+    /* ââ SIGHTS GRID ââ */
+    .sights-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+    .sight-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+      transition: box-shadow 0.2s, transform 0.2s;
+      display: flex; flex-direction: column; gap: 0.5rem;
+    }
+    .sight-card:hover {
+      box-shadow: 0 8px 28px rgba(0,0,0,0.1);
+      transform: translateY(-3px);
+    }
+    .sight-icon { font-size: 2rem; }
+    .sight-name { font-weight: 700; font-size: 0.95rem; color: var(--dark); }
+    .sight-desc { font-size: 0.82rem; color: var(--gray); flex: 1; }
+    .sight-links { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: auto; padding-top: 0.75rem; }
+    .sight-link {
+      font-size: 0.75rem; font-weight: 600;
+      color: var(--red); text-decoration: none;
+      display: inline-flex; align-items: center; gap: 0.25rem;
+    }
+    .sight-link:hover { text-decoration: underline; }
+
+    /* ââ PRACTICAL ââ */
+    .practical-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+    .practical-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+    }
+    .practical-icon { font-size: 1.5rem; margin-bottom: 0.5rem; }
+    .practical-title { font-weight: 700; font-size: 0.9rem; color: var(--dark); margin-bottom: 0.4rem; }
+    .practical-text { font-size: 0.82rem; color: var(--gray); line-height: 1.6; }
+    .practical-text a { color: var(--red); }
+
+    /* ââ FOOTER ââ */
+    footer {
+      background: var(--dark2);
+      color: rgba(255,255,255,0.4);
+      text-align: center;
+      padding: 2.5rem 2rem;
+      font-size: 0.82rem;
+    }
+    footer a { color: var(--gold); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    /* ââ RESPONSIVE ââ */
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .timeline::before { left: 0; }
+      .time-col { display: none; }
+      .time-block { padding-left: 1.5rem; }
+      .time-block::before {
+        content: '';
+        position: absolute; left: -7px; top: 12px;
+        width: 14px; height: 14px;
+        border-radius: 50%; background: var(--red);
+        border: 2px solid var(--off-white);
+      }
+      .resto-card { flex-direction: column; }
+      .resto-stars-col { flex-direction: row; align-items: center; gap: 0.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">ð²ð¨ Monaco Â· April 3</a>
+  <ul class="nav-links">
+    <li><a href="#itinerary">Itinerary</a></li>
+    <li><a href="#restaurants">Restaurants</a></li>
+    <li><a href="#sights">Sights</a></li>
+    <li><a href="#practical">Practical</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-flag">ð²ð¨</div>
+  <p class="hero-eyebrow">The Principality of Monaco</p>
+  <h1>One Day in<br/><span>Monaco</span></h1>
+  <p class="hero-subtitle">April 3, 2026 â The Perfect Itinerary</p>
+  <div class="hero-chips">
+    <span class="chip">âï¸ 18Â°C Â· Sunny</span>
+    <span class="chip">â­ 14 Michelin Stars</span>
+    <span class="chip">ðï¸ F1 Circuit Streets</span>
+    <span class="chip">ð° Royal Palace</span>
+    <span class="chip">ð° Belle Ãpoque Casino</span>
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stats-grid">
+    <div class="stat">
+      <div class="stat-icon">ð</div>
+      <div class="stat-value">2 kmÂ²</div>
+      <div class="stat-label">World's 2nd smallest country</div>
+    </div>
+    <div class="stat">
+      <div class="stat-icon">â­</div>
+      <div class="stat-value">14 Stars</div>
+      <div class="stat-label">Michelin stars Â· densest on Earth</div>
+    </div>
+    <div class="stat">
+      <div class="stat-icon">ð¶</div>
+      <div class="stat-value">20 min</div>
+      <div class="stat-label">Walk across the entire country</div>
+    </div>
+    <div class="stat">
+      <div class="stat-icon">ð«</div>
+      <div class="stat-value">30 min</div>
+      <div class="stat-label">From Nice Airport (NCE)</div>
+    </div>
+  </div>
+</div>
+
+<!-- ITINERARY -->
+<section id="itinerary" style="background: var(--off-white);">
+  <div class="container">
+    <p class="section-label">Day Plan</p>
+    <h2 class="section-title">Your Perfect Day</h2>
+    <p class="section-desc">From morning espresso to late-night roulette â a curated hour-by-hour guide to Monaco's very best.</p>
+
+    <div class="timeline">
+
+      <!-- MORNING -->
+      <div class="day-phase">
+        <span class="day-phase-label">âï¸ Morning</span>
+        <div class="day-phase-line"></div>
+      </div>
+
+      <div class="time-block">
+        <div class="time-col"><span class="time-tag">8:00 AM</span><div class="timeline-dot"></div></div>
+        <div class="time-content">
+          <div class="time-header">
+            <div class="time-title"><span class="time-emoji">â</span> Breakfast at CafÃ© de Paris</div>
+            <div class="time-meta"><span class="badge badge-price">~â¬25 pp</span></div>
+          </div>
+          <p class="time-desc">Start the day at the iconic terrace of CafÃ© de Paris on Casino Square. Croissants, cafÃ© crÃ¨me, and fresh orange juice while watching the city stir to life. The golden Belle Ãpoque setting makes even breakfast feel like an event.</p>
+          <div class="time-links">
+            <a class="time-link" href="https://www.montecarlosbm.com/en/restaurant-monaco/cafe-de-paris-monte-carlo" target="_blank" rel="noopener">Official site â</a>
+            <a class="time-link" href="https://maps.google.com/?q=CafÃ©+de+Paris+Monte-Carlo,+Monaco" target="_blank" rel="noopener">Google Maps â</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="time-block">
+        <div class="time-col"><span class="time-tag">9:15 AM</span><div class="timeline-dot"></div></div>
+        <div class="time-content">
+          <div class="time-header">
+            <div class="time-title"><span class="time-emoji">ð</span> MarchÃ© de la Condamine</div>
+            <div class="time-meta"><span class="badge badge-free">Free</span></div>
+          </div>
+          <p class="time-desc">Monaco's beloved open-air market at Place d'Armes. Colourful stalls overflow with ProvenÃ§al produce, fresh flowers, local cheese, and charcuterie. A genuine slice of daily MonÃ©gasque life before the tourist crowds arrive.</p>
+          <div class="time-links">
+            <a class="time-link" href="https://maps.google.com/?q=MarchÃ©+de+la+Condamine,+Monaco" target="_blank" rel="noopener">Google Maps â</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="time-block">
+        <div class="time-col"><span class="time-tag">10:15 AM</span><div class="timeline-dot"></div></div>
+        <div class="time-content">
+          <div class="time-header">
+            <div class="time-title"><span class="time-emoji">ð°</span> Monaco-Ville (Le Rocher)</div>
+            <div class="time-meta"><span class="badge badge-free">Free</span></div>
+          </div>
+          <p class="time-desc">Stroll the medieval lanes of Monaco's old town perched on the Rock. Stunning panoramic views over Port Hercule, the Mediterranean, and the French Riviera. Charming artisan boutiques and quiet squares away from the glam below.</p>
+          <div class="time-links">
+            <a class="time-link" href="https://maps.google.com/?q=Monaco-Ville,+Monaco" target="_blank" rel="noopener">Google Maps â</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="time-block">
+        <div class="time-col"><span class="time-tag">11:00 AM</span><div class="timeline-dot"></div></div>
+        <div class="time-content">
+          <div class="time-header">
+            <div class="time-title"><span class="time-emoji">âª</span> Saint Nicholas Cathedral</div>
+            <div class="time-meta"><span class="badge badge-free">Free</span></div>
+          </div>
+          <p class="time-desc">The stunning Romanesque-Byzantine cathedral where Grace Kelly married Prince Rainier in 1956. The graves of Princess Grace and Prince Rainier III are adorned with fresh flowers year-round â a genuinely moving stop.</p>
+          <div class="time-links">
+            <a class="time-link" href="https://cathedrale.mc/" target="_blank" rel="noopener">Official site â</a>
+            <a class="time-link" href="https://maps.google.com/?q=CathÃ©drale+Notre-Dame+ImmaculÃ©e,+Monaco" target="_blank" rel="noopener">Google Maps â</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="time-block">
+        <div class="time-col"><span class="time-tag">11:55 AM</span><div class="timeline-dot"></div></div>
+        <div class="time-content">
+          <div class="time-header">
+            <div class="time-title"><span class="time-emoji">ð</span> Changing of the Guard</div>
+            <div class="time-meta"><span class="badge badge-free">Free</span></div>
+          </div>
+          <p class="time-desc">Don't miss Monaco's daily tradition at the Prince's Palace gates. Happens at exactly 11:55 AM â arrive 5â10 minutes early for a good viewing position. The palace itself opens for tours in summer months (check current schedule).</p>
+          <div class="time-links">
+            <a class="time-link" href="https://www.palais.mc/en/" target="_blank" rel="noopener">Palace website â</a>
+            <a class="time-link" href="https://maps.google.com/?q=Prince's+Palace+of+Monaco" target="_blank" rel="noopener">Google Maps â</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- AFTERNOON -->
+      <div class="day-phase">
+        <span class="day-phase-label">ð¤ Afternoon</span>
+        <div class="day-phase-line"></div>
+      </div>
+
+      <div class="time-block">
+        <div class="time-col"><span class="time-tag">1:00 PM</span><div class="timeline-dot" style="background:var(--gold)"></div></div>
+        <div class="time-content">
+          <div class="time-header">
+            <div class="time-title"><span class="time-emoji">ð</span> Lunch â Rampoldi</div>
+            <div class="time-meta"><span class="badge badge-star">â­ Michelin Star</span><span class="badge badge-price">â¬80â120 pp</span></div>
+          </div>
+          <p class="time-desc">A Monaco institution since 1946 â blending Italian and ProvenÃ§al flavours in a gorgeous Belle Ãpoque dining room with crystal chandeliers and leather armchairs. A favourite of the royal family and regulars alike. Book 2â3 weeks in advance.</p>
+          <div class="time-links">
+            <a class="time-link" href="https://www.rampoldi.mc/" target="_blank" rel="noopener">Book a table â</a>
+            <a class="time-link" href="https://maps.google.com/?q=Rampoldi,+Monaco" target="_blank" rel="noopener">Google Maps â</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="tip-box">
+        <span style="font-size:1.2rem">ð¡</span>
+        <div><strong>Tip</strong> â For a lighter (and cheaper) lunch, try <a href="https://maps.google.com/?q=La+Rascasse,+Monaco" target="_blank" style="color:var(--red)">La Rascasse</a> on the harbour with fresh seafood and F1 circuit views right outside.</div>
+      </div>
+
+      <div class="time-block">
+        <div class="time-col"><span class="time-tag">2:45 PM</span><div class="timeline-dot"></div></div>
+        <div class="time-content">
+          <div class="time-header">
+            <div class="time-title"><span class="time-emoji">ð¦</span> MusÃ©e OcÃ©anographique</div>
+            <div class="time-meta"><span class="badge badge-price">â¬18 pp</span></div>
+          </div>
+          <p class="time-desc">Founded in 1910 by the explorer Prince Albert I â one of Europe's finest aquariums inside a spectacular clifftop building perched 85m above the sea. Don't skip the rooftop terrace for extraordinary panoramic views over Monaco and the Riviera.</p>
+          <div class="time-links">
+            <a class="time-link" href="https://oceano.mc/en/" target="_blank" rel="noopener">Official site â</a>
+            <a class="time-link" href="https://maps.google.com/?q=MusÃ©e+OcÃ©anographique+de+Monaco" target="_blank" rel="noopener">Google Maps â</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="time-block">
+        <div class="time-col"><span class="time-tag">4:30 PM</span><div class="timeline-dot"></div></div>
+        <div class="time-content">
+          <div class="time-header">
+            <div class="time-title"><span class="time-emoji">ð¸</span> Japanese Garden & Casino Square</div>
+            <div class="time-meta"><span class="badge badge-free">Garden Free</span></div>
+          </div>
+          <p class="time-desc">Wind down in the serene Japanese Garden â koi ponds, stone lanterns, and Zen calm in the heart of Monte-Carlo. Then stroll up to Casino Square to admire the Belle Ãpoque HÃ´tel de Paris and Casino faÃ§ade, and spot the supercars parked outside.</p>
+          <div class="time-links">
+            <a class="time-link" href="https://maps.google.com/?q=Japanese+Garden+Monte-Carlo,+Monaco" target="_blank" rel="noopener">Garden Maps â</a>
+            <a class="time-link" href="https://maps.google.com/?q=Casino+Square+Monaco" target="_blank" rel="noopener">Casino Square â</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="time-block">
+        <div class="time-col"><span class="time-tag">5:30 PM</span><div class="timeline-dot"></div></div>
+        <div class="time-content">
+          <div class="time-header">
+            <div class="time-title"><span class="time-emoji">ðï¸</span> Collection of Princely Cars</div>
+            <div class="time-meta"><span class="badge badge-price">â¬8 pp</span></div>
+          </div>
+          <p class="time-desc">Over 100 vehicles from the royal collection â spanning 1903 to present day, including historic F1 cars, vintage Rolls-Royces, and rare concept vehicles. A paradise for car enthusiasts, located in the Fontvieille quarter.</p>
+          <div class="time-links">
+            <a class="time-link" href="https://www.palais.mc/en/collection-of-classic-cars-hsh-the-prince-of-monaco.html" target="_blank" rel="noopener">Official site â</a>
+            <a class="time-link" href="https://maps.google.com/?q=Collection+of+Antique+Cars+Prince+of+Monaco" target="_blank" rel="noopener">Google Maps â</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- EVENING -->
+      <div class="day-phase">
+        <span class="day-phase-label">ð Evening</span>
+        <div class="day-phase-line"></div>
+      </div>
+
+      <div class="time-block">
+        <div class="time-col"><span class="time-tag">7:30 PM</span><div class="timeline-dot" style="background:var(--gold)"></div></div>
+        <div class="time-content">
+          <div class="time-header">
+            <div class="time-title"><span class="time-emoji">ð¸</span> Bar AmÃ©ricain â HÃ´tel de Paris</div>
+            <div class="time-meta"><span class="badge badge-price">~â¬25/cocktail</span></div>
+          </div>
+          <p class="time-desc">The pre-dinner ritual. The legendary Bar AmÃ©ricain inside the HÃ´tel de Paris has been serving Monaco's golden set since 1864. Impeccably crafted cocktails, an impeccably dressed crowd, and a sense that this is the centre of the universe. Smart-casual to elegant dress.</p>
+          <div class="time-links">
+            <a class="time-link" href="https://www.montecarlosbm.com/en/bar-monaco/bar-americain" target="_blank" rel="noopener">Official site â</a>
+            <a class="time-link" href="https://maps.google.com/?q=HÃ´tel+de+Paris+Monte-Carlo,+Monaco" target="_blank" rel="noopener">Google Maps â</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="time-block">
+        <div class="time-col"><span class="time-tag">9:00 PM</span><div class="timeline-dot" style="background:var(--gold); box-shadow: 0 0 12px var(--gold)"></div></div>
+        <div class="time-content" style="border-color: rgba(201,168,76,0.3); background: linear-gradient(135deg, #fffdf5, #fff);">
+          <div class="time-header">
+            <div class="time-title"><span class="time-emoji">ð</span> Dinner â Le Louis XV (Alain Ducasse)</div>
+            <div class="time-meta"><span class="badge badge-star">â­â­â­ 3 Michelin Stars</span><span class="badge badge-price">â¬210+ pp</span></div>
+          </div>
+          <p class="time-desc">The crown jewel of Monaco dining. Three Michelin stars, Mediterranean ingredients treated with extraordinary precision, and a gilded Louis XV dining room inside the HÃ´tel de Paris. Book weeks â ideally months â in advance. Worth every cent.</p>
+          <div class="time-links">
+            <a class="time-link" href="https://www.montecarlosbm.com/en/restaurant-monaco/le-louis-xv-alain-ducasse-hotel-de-paris" target="_blank" rel="noopener">Reserve a table â</a>
+            <a class="time-link" href="https://maps.google.com/?q=Le+Louis+XV+Alain+Ducasse,+Monaco" target="_blank" rel="noopener">Google Maps â</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="tip-box">
+        <span style="font-size:1.2rem">ð¡</span>
+        <div><strong>Dinner Alternatives</strong> â <a href="https://www.metropole.com/en/restaurants/joelrobuchon" target="_blank" style="color:var(--red)">JoÃ«l Robuchon Monte-Carlo</a> (2 stars, slightly less formal) or <a href="https://oceano.mc/en/" target="_blank" style="color:var(--red)">L'Abysse Monte-Carlo</a> (2 stars, exceptional omakase sushi).</div>
+      </div>
+
+      <div class="time-block">
+        <div class="time-col"><span class="time-tag">11:00 PM</span><div class="timeline-dot"></div></div>
+        <div class="time-content">
+          <div class="time-header">
+            <div class="time-title"><span class="time-emoji">ð°</span> Casino de Monte-Carlo</div>
+            <div class="time-meta"><span class="badge badge-price">Entry ~â¬17</span></div>
+          </div>
+          <p class="time-desc">End the night at the most iconic casino on earth. Even if you don't gamble, the lavish Belle Ãpoque interiors are extraordinary â crystal chandeliers, gilded ceilings, and frescoed salons. Jacket and tie required for the private gaming rooms.</p>
+          <div class="time-links">
+            <a class="time-link" href="https://www.montecarlosbm.com/en/casino-monaco/casino-monte-carlo" target="_blank" rel="noopener">Official site â</a>
+            <a class="time-link" href="https://maps.google.com/?q=Casino+de+Monte-Carlo,+Monaco" target="_blank" rel="noopener">Google Maps â</a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /timeline -->
+  </div>
+</section>
+
+<!-- RESTAURANTS -->
+<section id="restaurants" style="background: var(--dark2);">
+  <div class="container">
+    <p class="section-label" style="color:var(--gold)">Fine Dining</p>
+    <h2 class="section-title" style="color:var(--white)">Michelin-Starred Restaurants</h2>
+    <p class="section-desc" style="color:rgba(255,255,255,0.5)">Monaco has the highest concentration of Michelin stars per square kilometre on the planet. Here are the best.</p>
+
+    <div class="resto-grid">
+
+      <a class="resto-card" href="https://www.montecarlosbm.com/en/restaurant-monaco/le-louis-xv-alain-ducasse-hotel-de-paris" target="_blank" rel="noopener" style="border-color:rgba(201,168,76,0.4); background: linear-gradient(135deg, #fffdf0, #fff);">
+        <div class="resto-stars-col">
+          <div class="star-count">â­â­â­</div>
+          <div class="star-label">3 Stars</div>
+        </div>
+        <div class="resto-info">
+          <div class="resto-name">Le Louis XV â Alain Ducasse</div>
+          <div class="resto-meta">HÃ´tel de Paris Â· <span>Mediterranean French</span></div>
+          <div class="resto-tags"><span class="tag">Must-order: Tasting Menu</span><span class="tag">â¬210â300+ pp</span><span class="tag">Jacket required</span></div>
+          <span class="resto-link">Reserve â</span>
+        </div>
+      </a>
+
+      <a class="resto-card" href="https://www.metropole.com/en/restaurants/joelrobuchon" target="_blank" rel="noopener">
+        <div class="resto-stars-col">
+          <div class="star-count">â­â­</div>
+          <div class="star-label">2 Stars</div>
+        </div>
+        <div class="resto-info">
+          <div class="resto-name">JoÃ«l Robuchon Monte-Carlo</div>
+          <div class="resto-meta">HÃ´tel MÃ©tropole Â· <span>French Mediterranean</span></div>
+          <div class="resto-tags"><span class="tag">Must-order: Set menu</span><span class="tag">â¬150â220 pp</span><span class="tag">Smart-elegant</span></div>
+          <span class="resto-link">Reserve â</span>
+        </div>
+      </a>
+
+      <a class="resto-card" href="https://www.hotelhermitagemontecarlo.com/en/restaurants-bars/labysse" target="_blank" rel="noopener">
+        <div class="resto-stars-col">
+          <div class="star-count">â­â­</div>
+          <div class="star-label">2 Stars</div>
+        </div>
+        <div class="resto-info">
+          <div class="resto-name">L'Abysse Monte-Carlo</div>
+          <div class="resto-meta">HÃ´tel Hermitage Â· <span>Japanese Omakase Sushi</span></div>
+          <div class="resto-tags"><span class="tag">Must-order: Omakase</span><span class="tag">â¬180â250 pp</span><span class="tag">Intimate counter</span></div>
+          <span class="resto-link">Reserve â</span>
+        </div>
+      </a>
+
+      <a class="resto-card" href="https://www.rampoldi.mc/" target="_blank" rel="noopener">
+        <div class="resto-stars-col">
+          <div class="star-count">â­</div>
+          <div class="star-label">1 Star</div>
+        </div>
+        <div class="resto-info">
+          <div class="resto-name">Rampoldi</div>
+          <div class="resto-meta">Avenue des SpÃ©lugues Â· <span>Italian ProvenÃ§al</span></div>
+          <div class="resto-tags"><span class="tag">Must-order: Fresh pasta</span><span class="tag">â¬80â120 pp</span><span class="tag">Since 1946</span></div>
+          <span class="resto-link">Reserve â</span>
+        </div>
+      </a>
+
+      <a class="resto-card" href="https://www.metropole.com/en/restaurants/yoshi" target="_blank" rel="noopener">
+        <div class="resto-stars-col">
+          <div class="star-count">â­</div>
+          <div class="star-label">1 Star</div>
+        </div>
+        <div class="resto-info">
+          <div class="resto-name">Yoshi</div>
+          <div class="resto-meta">HÃ´tel MÃ©tropole Â· <span>Contemporary Japanese</span></div>
+          <div class="resto-tags"><span class="tag">Must-order: Omakase set</span><span class="tag">â¬100â150 pp</span><span class="tag">Japanese garden view</span></div>
+          <span class="resto-link">Reserve â</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- SIGHTS -->
+<section id="sights" style="background: var(--off-white);">
+  <div class="container">
+    <p class="section-label">Attractions</p>
+    <h2 class="section-title">Must-See Sights</h2>
+    <p class="section-desc">Everything worth seeing in the world's most glamorous two square kilometres.</p>
+
+    <div class="sights-grid">
+
+      <div class="sight-card">
+        <div class="sight-icon">ð°</div>
+        <div class="sight-name">Prince's Palace</div>
+        <div class="sight-desc">13th-century fortress remodelled during the Renaissance. Home to the Grimaldi dynasty for 700+ years. The changing of the guard happens daily at 11:55 AM sharp.</div>
+        <div class="sight-links">
+          <a class="sight-link" href="https://www.palais.mc/en/" target="_blank" rel="noopener">Website â</a>
+          <a class="sight-link" href="https://maps.google.com/?q=Prince's+Palace+of+Monaco" target="_blank" rel="noopener">Maps â</a>
+        </div>
+      </div>
+
+      <div class="sight-card">
+        <div class="sight-icon">ð¦</div>
+        <div class="sight-name">Oceanographic Museum</div>
+        <div class="sight-desc">One of Europe's finest aquariums, perched dramatically on the clifftop above the sea. Founded 1910 by the explorer Prince Albert I. Rooftop terrace views are unmissable.</div>
+        <div class="sight-links">
+          <a class="sight-link" href="https://oceano.mc/en/" target="_blank" rel="noopener">Website â</a>
+          <a class="sight-link" href="https://maps.google.com/?q=MusÃ©e+OcÃ©anographique+Monaco" target="_blank" rel="noopener">Maps â</a>
+        </div>
+      </div>
+
+      <div class="sight-card">
+        <div class="sight-icon">ð°</div>
+        <div class="sight-name">Casino de Monte-Carlo</div>
+        <div class="sight-desc">The world's most iconic casino. Belle Ãpoque masterpiece completed in 1863. Even without gambling, the gilded interiors are extraordinary. Entry ~â¬17.</div>
+        <div class="sight-links">
+          <a class="sight-link" href="https://www.montecarlosbm.com/en/casino-monaco/casino-monte-carlo" target="_blank" rel="noopener">Website â</a>
+          <a class="sight-link" href="https://maps.google.com/?q=Casino+de+Monte-Carlo" target="_blank" rel="noopener">Maps â</a>
+        </div>
+      </div>
+
+      <div class="sight-card">
+        <div class="sight-icon">âª</div>
+        <div class="sight-name">Saint Nicholas Cathedral</div>
+        <div class="sight-desc">Where Grace Kelly married Prince Rainier in 1956. The graves of both are adorned with fresh flowers year-round inside the choir â a genuinely moving visit.</div>
+        <div class="sight-links">
+          <a class="sight-link" href="https://cathedrale.mc/" target="_blank" rel="noopener">Website â</a>
+          <a class="sight-link" href="https://maps.google.com/?q=CathÃ©drale+Notre-Dame+ImmaculÃ©e+Monaco" target="_blank" rel="noopener">Maps â</a>
+        </div>
+      </div>
+
+      <div class="sight-card">
+        <div class="sight-icon">ð¸</div>
+        <div class="sight-name">Japanese Garden</div>
+        <div class="sight-desc">A serene Zen escape in the heart of Monte-Carlo â koi ponds, stone lanterns, and Mediterranean plants shaped in Japanese style. Free entry. Perfect after a rich lunch.</div>
+        <div class="sight-links">
+          <a class="sight-link" href="https://maps.google.com/?q=Japanese+Garden+Monaco" target="_blank" rel="noopener">Maps â</a>
+        </div>
+      </div>
+
+      <div class="sight-card">
+        <div class="sight-icon">ðï¸</div>
+        <div class="sight-name">Collection of Princely Cars</div>
+        <div class="sight-desc">100+ vehicles from the royal collection â from 1903 to today. Historic F1 cars, vintage Rolls-Royces, and rare concepts. A must for car enthusiasts. â¬8 entry.</div>
+        <div class="sight-links">
+          <a class="sight-link" href="https://www.palais.mc/en/collection-of-classic-cars-hsh-the-prince-of-monaco.html" target="_blank" rel="noopener">Website â</a>
+          <a class="sight-link" href="https://maps.google.com/?q=Collection+of+Antique+Cars+Monaco" target="_blank" rel="noopener">Maps â</a>
+        </div>
+      </div>
+
+      <div class="sight-card">
+        <div class="sight-icon">ð¢</div>
+        <div class="sight-name">Port Hercule</div>
+        <div class="sight-desc">Monaco's legendary harbour, home to some of the world's most extraordinary superyachts. The F1 Grand Prix runs right through here every May. Perfect for a harbour-side stroll.</div>
+        <div class="sight-links">
+          <a class="sight-link" href="https://maps.google.com/?q=Port+Hercule+Monaco" target="_blank" rel="noopener">Maps â</a>
+        </div>
+      </div>
+
+      <div class="sight-card">
+        <div class="sight-icon">ðï¸</div>
+        <div class="sight-name">Nouveau MusÃ©e National</div>
+        <div class="sight-desc">Contemporary art exhibitions across two stunning villas â Villa Sauber and Villa Paloma. A refined cultural counterpoint to all the glitz and glamour outside.</div>
+        <div class="sight-links">
+          <a class="sight-link" href="https://nmnm.mc/en" target="_blank" rel="noopener">Website â</a>
+          <a class="sight-link" href="https://maps.google.com/?q=Nouveau+MusÃ©e+National+de+Monaco" target="_blank" rel="noopener">Maps â</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PRACTICAL -->
+<section id="practical" style="background: var(--light);">
+  <div class="container">
+    <p class="section-label">Need to Know</p>
+    <h2 class="section-title">Practical Info</h2>
+    <p class="section-desc">Everything you need before you go.</p>
+
+    <div class="practical-grid">
+
+      <div class="practical-card">
+        <div class="practical-icon">âï¸</div>
+        <div class="practical-title">Getting There</div>
+        <div class="practical-text">Fly into <a href="https://www.nice.aeroport.fr/en" target="_blank" rel="noopener">Nice CÃ´te d'Azur (NCE)</a>. From there: taxi ~30 min (~â¬80), or <a href="https://www.sncf-connect.com/" target="_blank" rel="noopener">train (SNCF)</a> ~22 min (~â¬4) to Monaco-Monte-Carlo station. No airport in Monaco itself.</div>
+      </div>
+
+      <div class="practical-card">
+        <div class="practical-icon">ð½</div>
+        <div class="practical-title">Dress Code</div>
+        <div class="practical-text">Smart-casual for daytime. Evening at Le Louis XV or the Casino requires jacket & tie for men, cocktail dress for women. You won't regret over-dressing in Monaco â everyone else will be.</div>
+      </div>
+
+      <div class="practical-card">
+        <div class="practical-icon">ð</div>
+        <div class="practical-title">Reservations</div>
+        <div class="practical-text">Book Le Louis XV, JoÃ«l Robuchon, or L'Abysse <strong>months</strong> ahead. Rampoldi: 2â3 weeks. Casino entry needs no reservation. Palace tours: check schedule at <a href="https://www.palais.mc/en/" target="_blank" rel="noopener">palais.mc</a>.</div>
+      </div>
+
+      <div class="practical-card">
+        <div class="practical-icon">ð¶</div>
+        <div class="practical-title">Getting Around</div>
+        <div class="practical-text">Monaco is just 2 kmÂ² â most sights are a 10â15 min walk. Free public <a href="https://en.visitmonaco.com/practical-information/getting-around/escalators-and-elevators" target="_blank" rel="noopener">escalators and elevators</a> connect the Rock, Port, and Monte-Carlo. Taxis exist but are rarely needed.</div>
+      </div>
+
+      <div class="practical-card">
+        <div class="practical-icon">ð¶</div>
+        <div class="practical-title">Budget Guide</div>
+        <div class="practical-text">Budget (sights + casual meals): ~â¬150. Mid-range (one Michelin meal): â¬250â350. Full splurge (Le Louis XV + Casino): â¬500â700+. Monaco's free sights are genuinely world-class.</div>
+      </div>
+
+      <div class="practical-card">
+        <div class="practical-icon">ðºï¸</div>
+        <div class="practical-title">Useful Links</div>
+        <div class="practical-text">
+          <a href="https://en.visitmonaco.com/" target="_blank" rel="noopener">Visit Monaco (official tourism)</a><br/>
+          <a href="https://maps.google.com/?q=Monaco" target="_blank" rel="noopener">Google Maps â Monaco</a><br/>
+          <a href="https://guide.michelin.com/en/monaco-region/restaurants" target="_blank" rel="noopener">Michelin Guide Monaco</a><br/>
+          <a href="https://www.montecarlosbm.com/en" target="_blank" rel="noopener">Monte-Carlo SBM (hotels/dining)</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p style="font-family:'Playfair Display*',serif; font-size:1.2rem; color:var(--gold); margin-bottom:0.75rem;">ð²ð¨ Bon voyage â and bonne chance at the Casino.</p>
+  <p style="margin-bottom:1rem;">Monaco Itinerary Â· April 3, 2026</p>
+  <p>
+    <a href="https://en.visitmonaco.com/" target="_blank" rel="noopener">Visit Monaco</a> Â·
+    <a href="https://guide.michelin.com/en/monaco-region/restaurants" target="_blank" rel="noopener">Michelin Guide</a> Â·
+    <a href="https://maps.google.com/?q=Monaco" target="_blank" rel="noopener">Google Maps</a>
+  </p>
+</footer>
+
+</body>
+</html>
